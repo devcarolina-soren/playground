@@ -1,0 +1,70 @@
+.app {
+  display: grid;
+  gap: 32px;
+  margin: 0 auto;
+  max-width: 1040px;
+  padding: 48px 24px;
+}
+
+.app-header {
+  display: grid;
+  gap: 12px;
+}
+
+.app-header p,
+.theme-content p {
+  margin: 0;
+}
+
+.eyebrow {
+  color: #05838a;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.theme-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.theme-card {
+  background: var(--aura-surface-level-0);
+  border: 1px solid var(--aura-stroke-divider);
+  border-radius: 20px;
+  color: var(--aura-content-on-surface-high);
+  overflow: hidden;
+}
+
+.theme-content {
+  display: grid;
+  gap: 20px;
+  min-height: 280px;
+  padding: 28px;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.search-icon {
+  background: var(--aura-surface-level-1);
+  border: 1px solid var(--aura-stroke-neutral-low);
+  border-radius: 12px;
+  height: 32px;
+  padding: 10px;
+  width: 32px;
+}
+
+.token {
+  color: var(--aura-content-on-surface-low);
+  font-size: 0.9rem;
+}
+
+.token code {
+  color: var(--aura-content-on-surface-high);
+}
