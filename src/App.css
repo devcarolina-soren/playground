@@ -31,10 +31,10 @@
 }
 
 .theme-card {
-  background: var(--aura-surface-level-0);
-  border: 1px solid var(--aura-stroke-divider);
+  background: var(--atlas-surface-level-0);
+  border: 1px solid var(--atlas-stroke-divider);
   border-radius: 20px;
-  color: var(--aura-content-on-surface-high);
+  color: var(--atlas-content-on-surface-high);
   overflow: hidden;
 }
 
@@ -52,8 +52,8 @@
 }
 
 .search-icon {
-  background: var(--aura-surface-level-1);
-  border: 1px solid var(--aura-stroke-neutral-low);
+  background: var(--atlas-surface-level-1);
+  border: 1px solid var(--atlas-stroke-neutral-low);
   border-radius: 12px;
   height: 32px;
   padding: 10px;
@@ -61,10 +61,10 @@
 }
 
 .token {
-  color: var(--aura-content-on-surface-low);
+  color: var(--atlas-content-on-surface-low);
   font-size: 0.9rem;
 }
 
 .token code {
-  color: var(--aura-content-on-surface-high);
+  color: var(--atlas-content-on-surface-high);
 }

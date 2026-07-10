@@ -10,9 +10,9 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@sorenson-ast/aura-icons": "^0.0.2",
-    "@sorenson-ast/aura-primitives": "^0.0.2",
-    "@sorenson-ast/aura-web-react": "^0.0.2",
+    "@sorenson-ast/atlas-icons": "^0.0.0",
+    "@sorenson-ast/atlas-primitives": "^0.1.0",
+    "@sorenson-ast/atlas-web-react": "^0.0.0",
     "react": "^19.2.6",
     "react-dom": "^19.2.6"
   },

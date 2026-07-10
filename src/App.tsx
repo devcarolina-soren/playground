@@ -1,9 +1,7 @@
-import { tokens } from '@sorenson-ast/aura-primitives'
-import searchIcon from '@sorenson-ast/aura-icons/search.svg'
-import { AuraProvider, Button } from '@sorenson-ast/aura-web-react'
+import { tokens } from '@sorenson-ast/atlas-primitives'
+import searchIcon from '@sorenson-ast/atlas-icons/search.svg'
+import { AtlasProvider, Button, type ThemeName } from '@sorenson-ast/atlas-web-react'
 import './App.css'
-
-type ThemeName = 'light' | 'dark'
 
 const themes: ThemeName[] = ['light', 'dark']
 
@@ -11,9 +9,9 @@ function ThemeBlock({ theme }: Readonly<{ theme: ThemeName }>) {
   const tokenValue = tokens[theme].content.onSurface.high
 
   return (
-    <AuraProvider className="theme-card" theme={theme}>
+    <AtlasProvider className="theme-card" theme={theme}>
       <section className="theme-content">
-        <p className="eyebrow">AuraProvider theme="{theme}"</p>
+        <p className="eyebrow">AtlasProvider theme="{theme}"</p>
         <h2>{theme === 'light' ? 'Light theme' : 'Dark theme'}</h2>
 
         <div className="button-row">
@@ -29,7 +27,7 @@ function ThemeBlock({ theme }: Readonly<{ theme: ThemeName }>) {
           tokens.{theme}.content.onSurface.high = <code>{tokenValue}</code>
         </p>
       </section>
-    </AuraProvider>
+    </AtlasProvider>
   )
 }
 
@@ -37,10 +35,10 @@ function App() {
   return (
     <main className="app">
       <header className="app-header">
-        <p className="eyebrow">Aura Design System</p>
+        <p className="eyebrow">Atlas Design System</p>
         <h1>GitHub Packages playground</h1>
         <p>
-          Testando AuraProvider, Button, tokens de primitives e SVG de icons.
+          Testando AtlasProvider, Button, tokens de primitives e SVG de icons.
         </p>
       </header>
 
